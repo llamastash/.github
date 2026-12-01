@@ -19,7 +19,7 @@ LlamaStash gives you one binary for three jobs:
 curl -fsSL https://llamastash.dev/install.sh | sh
 
 # Homebrew
-brew install llamastash/llamastash/llamastash
+brew install llamastash
 
 # Cargo
 cargo install llamastash
@@ -44,7 +44,7 @@ The init wizard detects your hardware, installs the right `llama-server`, downlo
 ## Repositories
 
 - [llamastash/llamastash](https://github.com/llamastash/llamastash) - main source repo
-- [llamastash/homebrew-llamastash](https://github.com/llamastash/homebrew-llamastash) - Homebrew tap
+- [llamastash/homebrew-llamastash](https://github.com/llamastash/homebrew-llamastash) - backup Homebrew tap (the main formula is in homebrew-core)
 - [llamastash/llamastash.github.io](https://github.com/llamastash/llamastash.github.io) - website and install-script mirror
 
 ## Links
